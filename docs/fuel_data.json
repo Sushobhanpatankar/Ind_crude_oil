@@ -1,22 +1,6 @@
 {
   "history": [
     {
-      "ts_utc": "2026-09-13T06:35:17Z",
-      "ts_ist": "13 Sep",
-      "Delhi": {
-        "petrol": 102.12,
-        "diesel": 95.2
-      },
-      "Mumbai": {
-        "petrol": 111.21,
-        "diesel": 97.83
-      },
-      "Chennai": {
-        "petrol": 107.77,
-        "diesel": 99.55
-      }
-    },
-    {
       "ts_utc": "2026-09-14T06:47:34Z",
       "ts_ist": "14 Sep",
       "Delhi": {
@@ -1427,6 +1411,22 @@
     {
       "ts_utc": "2026-12-13T14:50:02Z",
       "ts_ist": "13 Dec",
+      "Delhi": {
+        "petrol": 102.12,
+        "diesel": 95.2
+      },
+      "Mumbai": {
+        "petrol": 111.21,
+        "diesel": 97.83
+      },
+      "Chennai": {
+        "petrol": 107.77,
+        "diesel": 99.55
+      }
+    },
+    {
+      "ts_utc": "2026-12-14T16:07:47Z",
+      "ts_ist": "14 Dec",
       "Delhi": {
         "petrol": 102.12,
         "diesel": 95.2
