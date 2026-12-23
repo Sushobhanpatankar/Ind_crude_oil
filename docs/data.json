@@ -1,14 +1,6 @@
 {
   "history": [
     {
-      "ts_utc": "2026-11-04T13:29:36Z",
-      "ts_ist": "04 Nov, 06:59 PM",
-      "crude_usd": 105.39,
-      "fx_rate": 94.834253,
-      "price_inr": 9994.58,
-      "price_inr_per_litre": 62.8641
-    },
-    {
       "ts_utc": "2026-11-04T23:00:15Z",
       "ts_ist": "05 Nov, 04:30 AM",
       "crude_usd": 105.39,
@@ -955,6 +947,14 @@
     {
       "ts_utc": "2026-12-23T12:53:58Z",
       "ts_ist": "23 Dec, 06:23 PM",
+      "crude_usd": 91.84,
+      "fx_rate": 92.819297,
+      "price_inr": 8524.52,
+      "price_inr_per_litre": 53.6177
+    },
+    {
+      "ts_utc": "2026-12-23T22:25:53Z",
+      "ts_ist": "24 Dec, 03:55 AM",
       "crude_usd": 91.84,
       "fx_rate": 92.819297,
       "price_inr": 8524.52,
